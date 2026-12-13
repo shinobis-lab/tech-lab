@@ -1,0 +1,16 @@
+{
+  "name": "FastAPI (Python 3.12)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "workspaceFolder": "/workspaces/tech-lab/backend",
+  "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspaces/tech-lab,type=bind",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  },
+  "forwardPorts": [8000]
+}
+
+
